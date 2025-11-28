@@ -1,0 +1,5 @@
+{
+  "name": "TrendLingo",
+  "description": "An AI-powered language learning assistant that generates English vocabulary from today's trending global news using Gemini 2.5.",
+  "requestFramePermissions": []
+}
